@@ -17,7 +17,7 @@
 
 实验采用经典的 **CIFAR-10** 数据集作为测试基准。在预训练（Pre-train）阶段，模型通过将同一张图片进行随机裁剪、颜色失真等两次不同的“恶作剧”，生成两个视角（Views），并以拉近同源视角、推远异源视角为优化目标。
 
-![](img\11.png)
+![](img/11.png)
 
 **核心训练脚本参数设置如下：**
 
@@ -35,7 +35,7 @@ python run.py -data ./datasets -dataset-name cifar10 --epochs 2 --batch-size 64 
 
 实验成功在本地无报错运行，完整完成了 2 个 Epoch（共计 $781 \times 2 = 1562$ 个训练 Steps）。
 
-![](img\22.png)
+![](img/22.png)
 
 通过启动 TensorBoard 监控训练过程，成功导出了模型自监督学习的“认亲准确率”曲线：
 
