@@ -35,7 +35,7 @@ python run.py -data ./datasets -dataset-name cifar10 --epochs 2 --batch-size 64 
 
 实验成功在本地无报错运行，完整完成了 2 个 Epoch（共计 $781 \times 2 = 1562$ 个训练 Steps）。
 
-![](img/22.png)
+![](img/12.png)
 
 通过启动 TensorBoard 监控训练过程，成功导出了模型自监督学习的“认亲准确率”曲线：
 
